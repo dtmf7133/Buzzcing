@@ -40,5 +40,5 @@ To help please donate by clicking <a href="https://numd.eu/l/dona1">https://numd
 
 ![Buzzcing in action #2](/Public/static/res/screenshot2.png)<br>
 
-Feedback: <a href="mailto:code@gaox.io" style="color:#e6d236;">code@gaox.io</a>
+Feedback: <a href="mailto:code@numd.eu" style="color:#e6d236;">code@numd.eu</a>
 
